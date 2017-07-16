@@ -4,4 +4,4 @@ Simple GTK-Ada example programs.
 
 ## Clock
 
-![]( gtk-bento/clock/example.jpg )
+![]( https://github.com/evilspacepirate/gtk-bento/raw/master/clock/example.jpg )
